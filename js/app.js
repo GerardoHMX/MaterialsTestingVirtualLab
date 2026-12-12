@@ -705,7 +705,12 @@
   const fsOn = () => !!document.fullscreenElement;
   const toggleFs = () => { if (!document.fullscreenEnabled) return; (fsOn() ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}); };
   fsBtn.onclick = toggleFs;
-  document.addEventListener('fullscreenchange', () => { $('fsLabel').textContent = fsOn() ? 'Salir de pantalla completa' : 'Pantalla completa'; });
+  document.addEventListener('fullscreenchange', () => {
+    const label = fsOn() ? 'Salir de pantalla completa' : 'Pantalla completa';
+    fsBtn.setAttribute('aria-label', label);
+    fsBtn.dataset.tip = fsOn() ? 'Salir de pantalla completa (F)' : 'Ver en pantalla completa (F)';
+    $('fsIcon').setAttribute('d', fsOn() ? 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' : 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5');
+  });
   window.addEventListener('keydown', e => { if (e.key === 'f' && !dlg.open && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) toggleFs(); });
 
   /* ===================================================================
