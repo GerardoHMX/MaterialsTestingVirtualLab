@@ -81,15 +81,18 @@
       <button id="tabRes" class="rounded-t-lg px-4 py-2 text-sm text-slate-300 hover:bg-slate-800">Resiliencia</button>
       <button id="tabFat" class="rounded-t-lg px-4 py-2 text-sm text-slate-300 hover:bg-slate-800">Fatiga</button>
     </nav>
-    <button id="btnShare" class="inline-flex items-center justify-center rounded-lg border border-slate-600 p-2 hover:bg-slate-800" data-tip="Compartir el enlace de la aplicación" aria-label="Compartir">
-      <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
-    </button>
-    <button id="btnInstall" class="hidden items-center justify-center rounded-lg border border-slate-600 p-2 hover:bg-slate-800 [&:not(.hidden)]:inline-flex" data-tip="Instalar como app en tu dispositivo" aria-label="Instalar como app">
-      <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-    </button>
-    <button id="btnFs" class="inline-flex items-center justify-center rounded-lg border border-slate-600 p-2 hover:bg-slate-800" data-tip="Ver en pantalla completa (F)" aria-label="Pantalla completa">
-      <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="fsIcon" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
-    </button>
+    <!-- Acciones: siempre a la derecha; en pantallas pequeñas pasan a su propia línea -->
+    <div class="ml-auto flex w-full items-center justify-end gap-[clamp(0.25rem,0.6vw,0.5rem)] sm:w-auto" role="toolbar" aria-label="Acciones de la aplicación">
+      <button id="btnShare" class="inline-flex items-center justify-center rounded-lg border border-slate-600 p-2 hover:bg-slate-800" data-tip="Compartir el enlace de la aplicación" aria-label="Compartir">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+      </button>
+      <button id="btnInstall" class="hidden items-center justify-center rounded-lg border border-slate-600 p-2 hover:bg-slate-800 [&:not(.hidden)]:inline-flex" data-tip="Instalar como app en tu dispositivo" aria-label="Instalar como app">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+      </button>
+      <button id="btnFs" class="inline-flex items-center justify-center rounded-lg border border-slate-600 p-2 hover:bg-slate-800" data-tip="Ver en pantalla completa (F)" aria-label="Pantalla completa">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="fsIcon" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
   </div>
 
   <div id="hdrTens" class="border-t border-slate-800 bg-slate-950/40">

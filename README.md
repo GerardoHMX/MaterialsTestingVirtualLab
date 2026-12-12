@@ -2,6 +2,8 @@
 
 Aplicación web didáctica que simula ensayos técnicos de materiales para explicar sus propiedades mecánicas de forma visual y esquemática. Está hecha con HTML, JavaScript y Tailwind CSS, sin servidor ni dependencias de instalación.
 
+**Ver la aplicación publicada:** https://gerardohmx.github.io/MaterialsTestingVirtualLab/
+
 ## Objetivo
 
 Ayudar a comprender cómo se comporta un material al someterlo a un ensayo: elegir el ensayo, definir la probeta y el material, calcular la curva y verla desarrollarse en una simulación controlable, con las zonas fundamentales identificadas.
