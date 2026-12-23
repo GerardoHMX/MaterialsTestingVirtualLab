@@ -27,7 +27,7 @@ Estructura de cada ensayo (misma en los cuatro):
 - **Cabecera:** nombre del ensayo, norma, material, probeta y condiciones (chips) + botón «Configurar ensayo».
 - **Izquierda:** simulación en canvas (identificando las zonas fundamentales), display digital, chips de fases/zonas clicables, controles de reproducción (inicio, paso atrás, reproducir hacia atrás, reproducir/pausa, paso adelante, final, barra de progreso, velocidad 0,25×–4×) y tarjeta de explicación de la fase actual con su fórmula.
 - **Derecha:** resultado («hero») con insignias de validez, gráficas, parámetros que se «iluminan» al llegar al punto donde se obtienen, condiciones de validez, recomendaciones.
-- **Pie:** fórmulas (con descripción de cada elemento) y vocabulario, **distintos por pestaña**; debajo, el bloque de licencia CC BY-NC-SA 4.0 de Gerardo Huizar Castro.
+- **Pie:** fórmulas (con descripción de cada elemento) y vocabulario, **distintos por pestaña**; debajo, el crédito «Realizado por Gerardo Huizar Castro».
 - **Flujo:** al abrir una pestaña por primera vez se abre el diálogo de configuración con valores por defecto; «Calcular y simular» construye el modelo y arranca la reproducción.
 
 ## 2. Archivos
@@ -95,7 +95,7 @@ Los valores de materiales son **típicos y orientativos** salvo la tabla del cur
 
 - Ids duplicados (un `<span id="hD">` chocó con el selector `hD`): usar prefijos y verificar.
 - Caché del navegador al probar: siempre `?v=$RANDOM`.
-- Reset de Tailwind: `img` es `display:block` (las imágenes de la licencia se apilaban; se fijó `display:inline`).
+- Reset de Tailwind: `img` es `display:block`.
 - `step` de los `<input type=number>` con `min` no entero bloquea el envío: se usa `step="any"`.
 - `-0` en ejes: normalizar `Math.abs(v)<1e-9 ? 0 : v` antes de formatear.
 - Dibujo dentro de recuadros: recortar (`clip`) las piezas que salen volando (probeta Charpy).
@@ -104,9 +104,9 @@ Los valores de materiales son **típicos y orientativos** salvo la tabla del cur
 ## 8. Publicación y metadatos
 
 - Sitio: `https://gerardohmx.github.io/MaterialsTestingVirtualLab/` (`canonical` y `og:url`); imagen `assets/og-image.png` (1200×630) también para `twitter:card`.
-- Autor/licencia: Gerardo Huizar Castro, CC BY-NC-SA 4.0 (bloque en el pie y sección en README).
+- Autor/licencia: Gerardo Huizar Castro, CC BY-NC-SA 4.0 (sección en README; el pie solo lleva el crédito).
 - Las dos metas `google-site-verification` tienen texto de ejemplo; hay que sustituirlas por el código real de Search Console (un solo valor, una sola línea).
-- Requiere internet (Tailwind CDN e iconos de Creative Commons).
+- Requiere internet (Tailwind CDN).
 
 ## 9. Pendientes conocidos
 
