@@ -503,7 +503,7 @@
 
 <!-- ============================= FOOTER ============================= -->
 <footer class="mt-2 bg-slate-900 text-slate-300">
-  <div class="mx-auto max-w-[1500px] px-4 py-5">
+  <div class="mx-auto max-w-[1500px] px-4 pb-24 pt-5">
     <div class="mb-3 flex items-center justify-between">
       <h2 class="text-sm font-bold uppercase tracking-wider text-white">Vocabulario y fórmulas</h2>
       <button id="ftToggle" class="rounded-md border border-slate-600 px-2.5 py-1 text-xs hover:bg-slate-800">Ocultar</button>
@@ -810,5 +810,20 @@
 <script src="js/fatigue-model.js"></script>
 <script src="js/fatigue.js"></script>
 <script src="js/pwa.js"></script>
+<!-- Promoción de Lienzo Web y botón «Opinar» -->
+<script>
+(() => {
+  // Al entrar se abre «Configurar ensayo»: el widget espera a que se cierre para no quedar detrás
+  const cfg = document.getElementById('cfg');
+  const cargar = () => {
+    const s = document.createElement('script');
+    s.src = 'https://gerardohmx.github.io/lienzo-web/widget/v1.js';
+    s.dataset.theme = 'white';
+    s.dataset.feedback = 'on';
+    document.body.append(s);
+  };
+  if (cfg.open) cfg.addEventListener('close', cargar, { once: true }); else cargar();
+})();
+</script>
 </body>
 </html>

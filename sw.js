@@ -1,5 +1,5 @@
 /* Service worker: red primero y, sin conexión, la copia guardada. */
-const CACHE = 'lab-ensayos-v1';
+const CACHE = 'lab-ensayos-v2';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
   'js/model.js', 'js/app.js', 'js/tabs.js', 'js/pwa.js',
@@ -20,7 +20,8 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET') return;
+  // El widget de Lienzo Web comparte dominio: va siempre directo a la red
+  if (e.request.method !== 'GET' || new URL(e.request.url).pathname.startsWith('/lienzo-web/')) return;
   e.respondWith(
     fetch(e.request)
       .then(res => {
