@@ -20,8 +20,9 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  // El widget de Lienzo Web comparte dominio: va siempre directo a la red
-  if (e.request.method !== 'GET' || new URL(e.request.url).pathname.startsWith('/lienzo-web/')) return;
+  // El widget de Lienzo Web va siempre directo a la red
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.hostname === 'tuwebapp.es' || url.pathname.startsWith('/lienzo-web/')) return;
   e.respondWith(
     fetch(e.request)
       .then(res => {
