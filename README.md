@@ -161,4 +161,4 @@ Los cuatro ensayos (tracción, dureza, resiliencia y fatiga) están disponibles.
 
 ## Licencia
 
-Realizado por Gerardo Huizar Castro bajo licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Realizado por Tu web a precio de estudiante bajo licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
